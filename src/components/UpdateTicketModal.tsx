@@ -81,12 +81,14 @@ export function UpdateTicketModal({
     )}h${String(nextStatusDateObj.getMinutes()).padStart(2, "0")}min`;
   }
 
-  const attachedTicketsContent = 
+  const attachedTicketsContent =
     attachedTickets && attachedTickets.length > 0
       ? `${attachedTickets.map((t) => `📌 *${t.key}:* ${t.value}`).join("\n")}`
       : "";
 
-  const modalContent = `🗣️ *SD - INCIDENTE ATIVO*\n\n📌 *ID:* ${ticket.ticket}${attachedTicketsContent && attachedTicketsContent.length > 0
+  const modalContent = `🗣️ *SD - INCIDENTE ATIVO*
+
+📌 *ID:* ${ticket.ticket}${attachedTicketsContent && attachedTicketsContent.length > 0
       ? `\n${attachedTicketsContent}`
       : ""}
 ⚡ *Prioridade:* ${severities[ticket.severityKey].label}

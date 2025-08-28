@@ -41,7 +41,7 @@ function App() {
 
   return (
     <div className="p-6 w-full h-screen bg-gradient-to-b from-zinc-900 to-zinc-800 flex flex-col items-center">
-      <h1 className="text-6xl font-bold mb-8 text-transparent bg-clip-text bg-gradient-to-r from-purple-500 via-cyan-400 to-violet-500">
+      <h1 className="text-6xl font-bold mb-30 text-transparent bg-clip-text bg-gradient-to-r from-purple-500 via-cyan-400 to-violet-500 mt-8">
         Kanban Service Desk
       </h1>
       <div className="grid grid-cols-3 w-full">
